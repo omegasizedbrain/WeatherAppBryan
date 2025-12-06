@@ -1,0 +1,918 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C51533FE2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C51533FD2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C51533E82EE37FCA0064EBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C51533CF2EE37FC80064EBF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C51533D62EE37FC80064EBF9;
+			remoteInfo = WeatherAppBryan;
+		};
+		C51533F22EE37FCA0064EBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C51533CF2EE37FC80064EBF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C51533D62EE37FC80064EBF9;
+			remoteInfo = WeatherAppBryan;
+		};
+		C51533FF2EE37FCA0064EBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C51533CF2EE37FC80064EBF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C51533FC2EE37FCA0064EBF9;
+			remoteInfo = "WeatherAppBryan Watch App";
+		};
+		C51534102EE37FCB0064EBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C51533CF2EE37FC80064EBF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C51533FC2EE37FCA0064EBF9;
+			remoteInfo = "WeatherAppBryan Watch App";
+		};
+		C515341A2EE37FCB0064EBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C51533CF2EE37FC80064EBF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C51533FC2EE37FCA0064EBF9;
+			remoteInfo = "WeatherAppBryan Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C51534262EE37FCB0064EBF9 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				C51533FE2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		C51533D72EE37FC80064EBF9 /* WeatherAppBryan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherAppBryan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C51533E72EE37FCA0064EBF9 /* WeatherAppBryanTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppBryanTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C51533F12EE37FCA0064EBF9 /* WeatherAppBryanUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppBryanUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C51533FD2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WeatherAppBryan Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C515340F2EE37FCB0064EBF9 /* WeatherAppBryan Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeatherAppBryan Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C51534192EE37FCB0064EBF9 /* WeatherAppBryan Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeatherAppBryan Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C51533D92EE37FC80064EBF9 /* WeatherAppBryan */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherAppBryan;
+			sourceTree = "<group>";
+		};
+		C51534012EE37FCA0064EBF9 /* WeatherAppBryan Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WeatherAppBryan Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C51533D42EE37FC80064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533E42EE37FCA0064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533EE2EE37FCA0064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533FA2EE37FCA0064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C515340C2EE37FCB0064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51534162EE37FCB0064EBF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C51533CE2EE37FC80064EBF9 = {
+			isa = PBXGroup;
+			children = (
+				C51533D92EE37FC80064EBF9 /* WeatherAppBryan */,
+				C51534012EE37FCA0064EBF9 /* WeatherAppBryan Watch App */,
+				C51533D82EE37FC80064EBF9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C51533D82EE37FC80064EBF9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C51533D72EE37FC80064EBF9 /* WeatherAppBryan.app */,
+				C51533E72EE37FCA0064EBF9 /* WeatherAppBryanTests.xctest */,
+				C51533F12EE37FCA0064EBF9 /* WeatherAppBryanUITests.xctest */,
+				C51533FD2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app */,
+				C515340F2EE37FCB0064EBF9 /* WeatherAppBryan Watch AppTests.xctest */,
+				C51534192EE37FCB0064EBF9 /* WeatherAppBryan Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C51533D62EE37FC80064EBF9 /* WeatherAppBryan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C51534272EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan" */;
+			buildPhases = (
+				C51533D32EE37FC80064EBF9 /* Sources */,
+				C51533D42EE37FC80064EBF9 /* Frameworks */,
+				C51533D52EE37FC80064EBF9 /* Resources */,
+				C51534262EE37FCB0064EBF9 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C51534002EE37FCA0064EBF9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C51533D92EE37FC80064EBF9 /* WeatherAppBryan */,
+			);
+			name = WeatherAppBryan;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppBryan;
+			productReference = C51533D72EE37FC80064EBF9 /* WeatherAppBryan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C51533E62EE37FCA0064EBF9 /* WeatherAppBryanTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C515342A2EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryanTests" */;
+			buildPhases = (
+				C51533E32EE37FCA0064EBF9 /* Sources */,
+				C51533E42EE37FCA0064EBF9 /* Frameworks */,
+				C51533E52EE37FCA0064EBF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C51533E92EE37FCA0064EBF9 /* PBXTargetDependency */,
+			);
+			name = WeatherAppBryanTests;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppBryanTests;
+			productReference = C51533E72EE37FCA0064EBF9 /* WeatherAppBryanTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C51533F02EE37FCA0064EBF9 /* WeatherAppBryanUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C515342D2EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryanUITests" */;
+			buildPhases = (
+				C51533ED2EE37FCA0064EBF9 /* Sources */,
+				C51533EE2EE37FCA0064EBF9 /* Frameworks */,
+				C51533EF2EE37FCA0064EBF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C51533F32EE37FCA0064EBF9 /* PBXTargetDependency */,
+			);
+			name = WeatherAppBryanUITests;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppBryanUITests;
+			productReference = C51533F12EE37FCA0064EBF9 /* WeatherAppBryanUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C51533FC2EE37FCA0064EBF9 /* WeatherAppBryan Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C51534232EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch App" */;
+			buildPhases = (
+				C51533F92EE37FCA0064EBF9 /* Sources */,
+				C51533FA2EE37FCA0064EBF9 /* Frameworks */,
+				C51533FB2EE37FCA0064EBF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C51534012EE37FCA0064EBF9 /* WeatherAppBryan Watch App */,
+			);
+			name = "WeatherAppBryan Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WeatherAppBryan Watch App";
+			productReference = C51533FD2EE37FCA0064EBF9 /* WeatherAppBryan Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C515340E2EE37FCB0064EBF9 /* WeatherAppBryan Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C51534302EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch AppTests" */;
+			buildPhases = (
+				C515340B2EE37FCB0064EBF9 /* Sources */,
+				C515340C2EE37FCB0064EBF9 /* Frameworks */,
+				C515340D2EE37FCB0064EBF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C51534112EE37FCB0064EBF9 /* PBXTargetDependency */,
+			);
+			name = "WeatherAppBryan Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "WeatherAppBryan Watch AppTests";
+			productReference = C515340F2EE37FCB0064EBF9 /* WeatherAppBryan Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C51534182EE37FCB0064EBF9 /* WeatherAppBryan Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C51534332EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch AppUITests" */;
+			buildPhases = (
+				C51534152EE37FCB0064EBF9 /* Sources */,
+				C51534162EE37FCB0064EBF9 /* Frameworks */,
+				C51534172EE37FCB0064EBF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C515341B2EE37FCB0064EBF9 /* PBXTargetDependency */,
+			);
+			name = "WeatherAppBryan Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "WeatherAppBryan Watch AppUITests";
+			productReference = C51534192EE37FCB0064EBF9 /* WeatherAppBryan Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C51533CF2EE37FC80064EBF9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					C51533D62EE37FC80064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					C51533E62EE37FCA0064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = C51533D62EE37FC80064EBF9;
+					};
+					C51533F02EE37FCA0064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = C51533D62EE37FC80064EBF9;
+					};
+					C51533FC2EE37FCA0064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					C515340E2EE37FCB0064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = C51533FC2EE37FCA0064EBF9;
+					};
+					C51534182EE37FCB0064EBF9 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = C51533FC2EE37FCA0064EBF9;
+					};
+				};
+			};
+			buildConfigurationList = C51533D22EE37FC80064EBF9 /* Build configuration list for PBXProject "WeatherAppBryan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C51533CE2EE37FC80064EBF9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C51533D82EE37FC80064EBF9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C51533D62EE37FC80064EBF9 /* WeatherAppBryan */,
+				C51533E62EE37FCA0064EBF9 /* WeatherAppBryanTests */,
+				C51533F02EE37FCA0064EBF9 /* WeatherAppBryanUITests */,
+				C51533FC2EE37FCA0064EBF9 /* WeatherAppBryan Watch App */,
+				C515340E2EE37FCB0064EBF9 /* WeatherAppBryan Watch AppTests */,
+				C51534182EE37FCB0064EBF9 /* WeatherAppBryan Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C51533D52EE37FC80064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533E52EE37FCA0064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533EF2EE37FCA0064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533FB2EE37FCA0064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C515340D2EE37FCB0064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51534172EE37FCB0064EBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C51533D32EE37FC80064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533E32EE37FCA0064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533ED2EE37FCA0064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51533F92EE37FCA0064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C515340B2EE37FCB0064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C51534152EE37FCB0064EBF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C51533E92EE37FCA0064EBF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C51533D62EE37FC80064EBF9 /* WeatherAppBryan */;
+			targetProxy = C51533E82EE37FCA0064EBF9 /* PBXContainerItemProxy */;
+		};
+		C51533F32EE37FCA0064EBF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C51533D62EE37FC80064EBF9 /* WeatherAppBryan */;
+			targetProxy = C51533F22EE37FCA0064EBF9 /* PBXContainerItemProxy */;
+		};
+		C51534002EE37FCA0064EBF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C51533FC2EE37FCA0064EBF9 /* WeatherAppBryan Watch App */;
+			targetProxy = C51533FF2EE37FCA0064EBF9 /* PBXContainerItemProxy */;
+		};
+		C51534112EE37FCB0064EBF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C51533FC2EE37FCA0064EBF9 /* WeatherAppBryan Watch App */;
+			targetProxy = C51534102EE37FCB0064EBF9 /* PBXContainerItemProxy */;
+		};
+		C515341B2EE37FCB0064EBF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C51533FC2EE37FCA0064EBF9 /* WeatherAppBryan Watch App */;
+			targetProxy = C515341A2EE37FCB0064EBF9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C51534212EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C51534222EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C51534242EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppBryan Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppBryan;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ca.sheridan.WeatherAppBryan;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryan.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		C51534252EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppBryan Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppBryan;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ca.sheridan.WeatherAppBryan;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryan.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		C51534282EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppBryan/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppBryan;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C51534292EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppBryan/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppBryan;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C515342B2EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryanTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppBryan.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppBryan";
+			};
+			name = Debug;
+		};
+		C515342C2EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryanTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppBryan.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppBryan";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C515342E2EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryanUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherAppBryan;
+			};
+			name = Debug;
+		};
+		C515342F2EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.sheridan.WeatherAppBryanUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherAppBryan;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C51534312EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ca.sheridan.WeatherAppBryan-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppBryan Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppBryan Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		C51534322EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ca.sheridan.WeatherAppBryan-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppBryan Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppBryan Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		C51534342EE37FCB0064EBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ca.sheridan.WeatherAppBryan-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WeatherAppBryan Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		C51534352EE37FCB0064EBF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ca.sheridan.WeatherAppBryan-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WeatherAppBryan Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C51533D22EE37FC80064EBF9 /* Build configuration list for PBXProject "WeatherAppBryan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C51534212EE37FCB0064EBF9 /* Debug */,
+				C51534222EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C51534232EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C51534242EE37FCB0064EBF9 /* Debug */,
+				C51534252EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C51534272EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C51534282EE37FCB0064EBF9 /* Debug */,
+				C51534292EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C515342A2EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryanTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C515342B2EE37FCB0064EBF9 /* Debug */,
+				C515342C2EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C515342D2EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryanUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C515342E2EE37FCB0064EBF9 /* Debug */,
+				C515342F2EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C51534302EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C51534312EE37FCB0064EBF9 /* Debug */,
+				C51534322EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C51534332EE37FCB0064EBF9 /* Build configuration list for PBXNativeTarget "WeatherAppBryan Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C51534342EE37FCB0064EBF9 /* Debug */,
+				C51534352EE37FCB0064EBF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C51533CF2EE37FC80064EBF9 /* Project object */;
+}
