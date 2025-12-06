@@ -62,3 +62,9 @@ struct WeatherMap: Codable{
     var name: String
     var cod: Int
 }
+
+struct WeatherInfo{
+    
+    let name : String
+    let temp : Double
+}

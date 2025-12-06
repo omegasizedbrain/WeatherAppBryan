@@ -6,14 +6,54 @@
 //
 
 import Foundation
+import WatchConnectivity
 
 @MainActor
-class WeatherViewModel : ObservableObject{
+class WeatherViewModel : NSObject, ObservableObject, WCSessionDelegate{
     
     @Published var weatherMap: WeatherMap?
     @Published var error = ""
+    var session : WCSession = .default
+    @Published var selectedCity: WeatherInfo?
+    
+    override init(){
+        super.init()
+        selectedCity = nil
+        if WCSession.isSupported(){
+            self.session = WCSession.default
+            session.delegate = self
+            session.activate()
+        }
+        
+    }
+    func session(_ session: WCSession, didReceiveMessage message: [String : Any]) {
+        print("message: \(message)")
+        
+        let name = message["name"] as! String
+        let temp = message["temp"] as! Double
+        self.selectedCity = WeatherInfo(name: name, temp: temp)
+    }
+    func session(_ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState, error: (any Error)?) {
+    
+    }
+    func sendData(city: WeatherMap){
+        session.sendMessage(["name": city.name, "temp": city.main.temp], replyHandler: nil)
+    }
+    
+    #if os(iOS)
+        func sessionDidBecomeInactive(_ session: WCSession) {
+            print("Session Did Become Inactive")
+        }
+        func sessionDidDeactivate(_ session: WCSession) {
+            print("Session Did Deactivate")
+        }
+    #endif
     
     
+    func startSession(){
+        
+        self.session.activate()
+    }
     func fetchWeather(city: String) async {
         
         do {
@@ -35,6 +75,7 @@ class WeatherViewModel : ObservableObject{
             
             
             print("done")
+            sendData(city: self.weatherMap!)
             
         } catch{
             print("error \(error)")
@@ -43,3 +84,5 @@ class WeatherViewModel : ObservableObject{
         
     }
 }
+
+

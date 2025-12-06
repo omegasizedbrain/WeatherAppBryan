@@ -8,12 +8,21 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @ObservedObject
+    var vm = WeatherViewModel()
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            
+            Text("Selected City Info")
+            if let weatherMap = vm.selectedCity{
+                Text("City Name: \(weatherMap.name)")
+                Text("City Temp: \(weatherMap.temp)")
+            }else{
+                Text("No Weather Data")
+            }
+            
         }
         .padding()
     }

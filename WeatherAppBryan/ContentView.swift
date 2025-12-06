@@ -43,8 +43,12 @@ struct ContentView: View {
             Text("Latitude: \(lat), Longitide: \(lon)")
             
             Spacer()
+            Text("Bryan Williams -- 991706032")
         }
         .padding()
+        .onAppear(){
+            vm.startSession()
+        }
     }
     
 }
